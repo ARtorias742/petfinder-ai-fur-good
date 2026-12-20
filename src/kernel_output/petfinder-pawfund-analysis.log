@@ -1,0 +1,53 @@
+[{"stream_name":"stderr","time":7.40615149,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.406204067,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.485782709,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.485817225,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.485823101,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.485828199,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.267296666,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.267331852,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.26734297,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.267348433,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":188.835786712,"data":"Pawpularity train: /kaggle/input/datasets/artorias12/petfinder-pawpularity-metadata/train.csv\n"}
+,{"stream_name":"stdout","time":188.835821449,"data":"(9885, 14)\n"}
+,{"stream_name":"stdout","time":188.835828786,"data":"['Id', 'Subject Focus', 'Eyes', 'Face', 'Near', 'Action', 'Accessory', 'Group', 'Collage', 'Human', 'Occlusion', 'Info', 'Blur', 'Pawpularity']\n"}
+,{"stream_name":"stdout","time":188.960438866,"data":"Baseline features: (9885, 12) target mean/std: 38.049974709155286 20.59801276194851\n"}
+,{"stream_name":"stdout","time":196.854134787,"data":"Metadata-only CV RMSE=20.699, R2=-0.010\n"}
+,{"stream_name":"stdout","time":198.355290447,"data":"Synthetic conversion AUC: 0.6958419807325157 AP: 0.24532271662006683\n"}
+,{"stream_name":"stdout","time":198.355352563,"data":"{\n"}
+,{"stream_name":"stdout","time":198.355359162,"data":"  \"assumptions\": {\n"}
+,{"stream_name":"stdout","time":198.355365371,"data":"    \"active_users_per_month\": 1000,\n"}
+,{"stream_name":"stdout","time":198.35537133,"data":"    \"predicted_donor_conversion_rate\": 0.020833333333333332,\n"}
+,{"stream_name":"stdout","time":198.355377545,"data":"    \"payment_prompt_rate\": 0.12,\n"}
+,{"stream_name":"stdout","time":198.355383384,"data":"    \"avg_donation_usd\": 9.988326848249027,\n"}
+,{"stream_name":"stdout","time":198.355389495,"data":"    \"hosting_month_usd\": 5.0,\n"}
+,{"stream_name":"stdout","time":198.355395318,"data":"    \"inference_per_1k_users_usd\": 0.02,\n"}
+,{"stream_name":"stdout","time":198.355401143,"data":"    \"synthetic_data\": true\n"}
+,{"stream_name":"stdout","time":198.355406776,"data":"  },\n"}
+,{"stream_name":"stdout","time":198.355412432,"data":"  \"expected_donors\": 2.4999999999999996,\n"}
+,{"stream_name":"stdout","time":198.355418434,"data":"  \"expected_funds_raised_usd\": 24.970817120622563,\n"}
+,{"stream_name":"stdout","time":198.35542425,"data":"  \"estimated_monthly_cost_usd\": 5.02,\n"}
+,{"stream_name":"stdout","time":198.355430031,"data":"  \"cost_as_pct_of_funds\": 20.10346708219712\n"}
+,{"stream_name":"stdout","time":198.35545718,"data":"}\n"}
+,{"stream_name":"stdout","time":198.850488259,"data":"# PetFinder.my AI Fur Good — Notebook Summary\n"}
+,{"stream_name":"stdout","time":198.850526859,"data":"## Product: PawFund\n"}
+,{"stream_name":"stdout","time":198.850533486,"data":"- Pet appeal model (photo metadata + optional image embeddings) predicts Pawpularity; CV RMSE=20.70, R2=-0.01.\n"}
+,{"stream_name":"stdout","time":198.850538648,"data":"- Synthetic donation validation: conversion AUC=0.70; used only to validate the workflow/economics.\n"}
+,{"stream_name":"stdout","time":198.850543712,"data":"- Economics per 1,000 active users: expected raised $24.97; monthly cost $5.02 (20.10% of funds).\n"}
+,{"stream_name":"stdout","time":198.850548901,"data":"- Live demo: separate link; notebook reproducible end to end.\n"}
+,{"stream_name":"stdout","time":198.850553958,"data":"\n"}
+,{"stream_name":"stdout","time":198.850558549,"data":"## Required attachments checklist\n"}
+,{"stream_name":"stdout","time":198.85056323,"data":"- [ ] Public Kaggle Notebook (this file)\n"}
+,{"stream_name":"stdout","time":198.850568008,"data":"- [ ] Live project URL (website/app/plugin) kept online through judging\n"}
+,{"stream_name":"stdout","time":198.850573014,"data":"- [ ] Media gallery: cover, screenshots, \u003c=3 min YouTube walkthrough\n"}
+,{"stream_name":"stdout","time":198.850578174,"data":"- [ ] Writeup \u003c=1500 words with cost per 1000 users vs funds raised\n"}
+,{"stream_name":"stdout","time":198.850583294,"data":"\n"}
+,{"stream_name":"stderr","time":202.534696293,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":202.534760901,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":202.726809683,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":202.726849124,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":203.697132558,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":203.797883635,"data":"[NbConvertApp] Writing 24920 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":207.273688943,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":207.982816707,"data":"[NbConvertApp] Writing 331258 bytes to __results__.html\n"}
+]

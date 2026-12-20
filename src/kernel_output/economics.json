@@ -1,0 +1,15 @@
+{
+  "assumptions": {
+    "active_users_per_month": 1000,
+    "predicted_donor_conversion_rate": 0.020833333333333332,
+    "payment_prompt_rate": 0.12,
+    "avg_donation_usd": 9.988326848249027,
+    "hosting_month_usd": 5.0,
+    "inference_per_1k_users_usd": 0.02,
+    "synthetic_data": true
+  },
+  "expected_donors": 2.4999999999999996,
+  "expected_funds_raised_usd": 24.970817120622563,
+  "estimated_monthly_cost_usd": 5.02,
+  "cost_as_pct_of_funds": 20.10346708219712
+}
